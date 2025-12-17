@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>نیت کن و فال حافظ بگیر</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="seeds"></div>
+
+  <!-- Loading overlay -->
+  <div id="loadingOverlay" class="loading hidden" aria-hidden="true">
+    <div class="loadingCard">
+      <div class="pomegranate" aria-hidden="true">
+        <div class="pomTop"></div>
+        <div class="pomBody"></div>
+        <div class="pomSeeds">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="loadingText">
+        <div class="loadingTitle" id="loadingTitle">حافظ در حال گشودن فال شماست…</div>
+        <div class="loadingSub" id="loadingSub">یک لحظه صبر کن 🍉</div>
+        <div class="loadingBar"><i></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <header>
+  <div class="brand">
+    <img class="brandLogo" src="Final-Yalda.png" alt="پرستو سیر" />
+    <h1>نیت کن و فال حافظ بگیر</h1>
+    <p>شماره رو وارد کن و دکمه «فال بگیر» را بزن</p>
+  </div>
+</header>
+
+
+    <main>
+      <!-- Step 1: Mobile form -->
+      <section class="card" id="formSection">
+        <div class="formTitle">
+          <div>
+            <div class="formHeadline">شروع فال</div>
+            <div class="mini">ای حافظا... 🍉</div>
+          </div>
+        </div>
+
+        <form id="falForm">
+          <label for="mobile">شماره موبایل</label>
+          <input
+            id="mobile"
+            name="mobile"
+            inputmode="numeric"
+            autocomplete="tel"
+            placeholder="مثلاً 09123456789"
+            maxlength="11"
+          />
+          <button class="btn" type="submit">فال بگیر</button>
+
+          <div class="hint">
+                     </div>
+        </form>
+      </section>
+
+      <!-- Step 2: Fortune view -->
+      <section class="card" id="fortuneSection">
+        <div class="fortuneTop">
+          <div>
+            <h2>تو امشب این فال از حافظه</h2>
+            <div class="mini" id="metaText"></div>
+          </div>
+          <!-- ✅ وضعیت/انجام شد حذف شد -->
+          <div class="badge hidden" id="statusBadge">—</div>
+        </div>
+
+        <div class="fortuneBody" id="fortuneBox">
+          <div class="poemTitle">
+            <b id="poemName">—</b>
+            <div class="actions">
+              <button class="ghost" id="againBtn" type="button">یه فال دیگه</button>
+              <button class="ghost" id="copyBtn" type="button">کپی متن فال</button>
+              <button class="ghost" id="shareBtn" type="button">اشتراک‌گذاری</button>
+            </div>
+          </div>
+
+          <!-- Summary first -->
+          <div id="summaryBox" class="summaryBox hidden">
+            <div class="summaryTitle">خلاصه فال</div>
+            <div id="summaryText"></div>
+          </div>
+
+          <pre id="poemText">نیت کن ، شماره رو وارد کن ، فال بگیر.…</pre>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      طراحی شده توسط
+      <a class="footerLink" href="https://github.com/shayanostovar/Fal-e-HafezGenerator-YaldaNight" target="_blank" rel="noopener">پرستو سیر</a>
+    </footer>
+  </div>
+
+  <!-- مهم: اول دیتاست، بعد اپ -->
+  <script src="hafez-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
